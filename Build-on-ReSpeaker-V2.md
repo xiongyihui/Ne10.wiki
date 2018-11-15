@@ -5,6 +5,7 @@ mkdir -p Ne10/build
 cd Ne10/build
 export NE10_LINUX_TARGET_ARCH=armv7
 cmake -DGNULINUX_PLATFORM=ON -DNE10_BUILD_UNIT_TEST=ON  -DNE10_PERFORMANCE_TEST=ON ..
+make
 ./samples/NE10_test_static
 
 # performance test
